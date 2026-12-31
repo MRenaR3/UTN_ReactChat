@@ -45,8 +45,8 @@ function App() {
       mensajes: [],
     };
 
-    setChats((prev) => [nuevoChat, ...prev]); // Lo agrega arriba de todo
-    setChatActivoId(nuevoChat.id); // Lo abre automáticamente
+    setChats((prev) => [nuevoChat, ...prev]);
+    setChatActivoId(nuevoChat.id);
   };
 
   const enviarMensaje = (texto) => {
